@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+kaggle.json
+.kaggle/
+data/
+*.zip
+models/
+reports/lab1_metrics.json
+reports/lab2_metrics.json
+reports/lab2_predictions.png
+reports/lab3_grid_results.json
+reports/lab3_optuna_results.json
+reports/lab3_comparison.json
+reports/lab3_summary.md
+/.venv
