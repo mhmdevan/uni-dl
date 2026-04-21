@@ -15,3 +15,5 @@ reports/lab3_optuna_results.json
 reports/lab3_comparison.json
 reports/lab3_summary.md
 /.venv
+/archive
+/db-6
